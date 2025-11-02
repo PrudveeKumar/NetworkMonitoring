@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# NS3 outputs
+*.pcap
+*.tr
+*.xml
+*.dat
+*.txt
+ns3_simulations/output/*
+!ns3_simulations/output/.gitkeep
+
+# Data files
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Flask
+instance/
+.webassets-cache
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Generated images
+*.png
+*.jpg
+*.svg
+!static/*.png
+!static/*.jpg
