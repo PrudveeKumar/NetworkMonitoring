@@ -57,6 +57,11 @@ def load_metrics():
 @app.route('/')
 def index():
     """Main dashboard page"""
+    return render_template('live_dashboard.html')
+
+@app.route('/static-dashboard')
+def static_dashboard():
+    """Static dashboard page"""
     return render_template('dashboard.html')
 
 
